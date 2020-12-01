@@ -1,4 +1,4 @@
-Welcome to the Rocket wiki! :rocket:
+# Welcome to the Rocket wiki! :rocket:
 #### [Rocket Live]() (coming soon)
 
 ## Rocket Design Documents
