@@ -13,7 +13,7 @@ Capture content that fascinates you from across the web, then read, watch, or li
 * Users can navigate to a Discover tab for browsing new articles
 * Users can save articles from Discover
 * Saved articles will show up in the user's Saved dashboard
-## 5. Reading Mode - (12/13/2020, 1 days)
+## 5. Reading Mode - (12/13/2020, 1 day)
 * Users can open articles in a minimalist reading mode
 * Users can choose to view the original article
 ## 6. Save via URL - (12/14/2020, 0.5 days)
