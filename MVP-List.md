@@ -1,3 +1,6 @@
+Capture content that fascinates you from across the web, then read, watch, or listen to it in Rocket. 
+***
+
 ## 1. Hosting on Heroku - (DD/MM/YYYY)
 ## 2. New account creation, login, and guest/demo login - (DD/MM/YYYY, X days)
 * Users can sign up, sign in, log out
