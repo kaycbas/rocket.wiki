@@ -2,7 +2,7 @@
 #### [Rocket Live]() (coming soon)
 
 ## Rocket Design Documents
-* [MVP List]()
+* [MVP List](MVP List)
 * [Schema]()
 * [Sample State]()
 * [Frontend Routes]()
