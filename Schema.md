@@ -9,19 +9,26 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+* Index on username, unique: true
+* Index on email, unique: true
+* Index on session_token, unique: true
 ### `Articles`
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| title       | string    | not null              |
+| title       | string    | not null, index       |
 | url         | string    | not null              |
 | content     | text      | not null              |
 | discover    | boolean   | not null              |
+* Index on title
 ## `Saves`
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| user_id     | integer   | not null              |
-| article_id  | integer   | not null              |
+| user_id     | integer   | not null, indexed     |
+| article_id  | integer   | not null, indexed     |
 | archived    | boolean   | not null              |
 | favorited   | boolean   | not null              |
+* Joins table linking Users and Articles
+* Index on user_id
+* Index on article_id
