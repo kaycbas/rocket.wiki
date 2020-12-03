@@ -16,7 +16,7 @@
 |`Column Name`|`Data Type`|`Details`              |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
-| title       | string    | not null, index       |
+| title       | string    | not null, indexed     |
 | url         | string    | not null              |
 | content     | text      | not null              |
 | featured    | boolean   | not null              |
