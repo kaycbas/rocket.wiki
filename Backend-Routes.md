@@ -12,5 +12,8 @@
 * `GET` `/api/articles` - get all articles (optionally filtered by params)
 * `GET` `/api/articles/:id` - get article details by id
 * `POST` `/api/articles` - create a new article
-* `PATCH` `/api/articles/:id` - edit article relationship with user (i.e. saved, archived, favorited)
 * `DELETE` `/api/articles/:id` - delete an article
+### `saves`
+* `POST` `/api/articles/:article_id/saves`
+* `PATCH` `/api/articles/:article_id/saves`
+* `DELETE` `/api/articles/:article_id/saves`
