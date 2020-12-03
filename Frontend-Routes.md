@@ -24,6 +24,7 @@ The following routes defined in App will render the main components:
     * `ArticleIndex`
         * `ArticleIndexItem`
 * `/archive`
+    * `MainNav`
     * `Sidebar`
     * `ArticleIndex`
         * `ArticleIndexItem`
