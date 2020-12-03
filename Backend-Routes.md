@@ -15,5 +15,5 @@
 * `DELETE` `/api/articles/:id` - delete an article
 ### `saves`
 * `POST` `/api/articles/:article_id/saves` - saves an article
-* `PATCH` `/api/articles/:article_id/saves` - moves an article between list, archive, and favorite
+* `PATCH` `/api/saves/:save_id` - edits the save relationship between user and article
 * `DELETE` `/api/articles/:article_id/saves` - unsaves and article
