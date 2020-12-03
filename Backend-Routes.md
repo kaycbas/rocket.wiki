@@ -3,8 +3,8 @@
 * `GET /` `StaticPagesController#root`
 ## API Endpoints
 ### `users`
-* `GET /api/users` - returns the user information
 * `POST /api/users` - sign up
+* `GET /api/users/:id` - retrieve the user information
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
