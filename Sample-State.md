@@ -9,7 +9,8 @@
                 url: "http://paulgraham.com/lesson.html",
                 content: "The most damaging thing you learned in school...",
                 featured: true,
-                saveId: 1
+                saveId: 1,
+                isFavorited: false
             },
             ...
         },
@@ -19,7 +20,6 @@
                 userId: 1,
                 articleId: 1,
                 archived: true,
-                favorited: true
             },
             ...
         }
