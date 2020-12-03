@@ -30,5 +30,5 @@
 | archived    | boolean   | not null              |
 | favorited   | boolean   | not null              |
 * Joins table linking Users and Articles
-* Index on user_id
+* index on [:user_id, :asset_id], unique: true
 * Index on article_id
