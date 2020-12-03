@@ -17,7 +17,7 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null, indexed     |
-| url         | string    | not null              |
+| articleUrl  | string    | not null              |
 | content     | text      | not null              |
 | featured    | boolean   | not null              |
 * Index on title
