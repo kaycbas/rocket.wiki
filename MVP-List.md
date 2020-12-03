@@ -21,6 +21,7 @@ Capture content that fascinates you from across the web, then read, watch, or li
 * Articles saved via url will show up in the user's Saved articles
 ## 7. Production README - (12/14/2020, 0.5 days)
 ## Bonus: 
-* Support for highlighting, notes, and tagging
-* Reading Mode for articles saved via URL
+* Users can tag articles
+* Users can highlight articles
+* Reading Mode for articles saved via URL (involves web scraping)
 * Chrome extension for saving articles
