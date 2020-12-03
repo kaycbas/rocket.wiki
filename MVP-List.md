@@ -7,7 +7,7 @@ Capture content that fascinates you from across the web, then read, watch, or li
 * Users can't use certain features without logging in
 ## 3. Discover Articles - (12/11/2020, 2 days)
 * Users can navigate to a Discover tab for browsing new articles
-* Users can open articles
+* Users can open articles (minimal styling)
 * Users can save articles
 ## 4. Reading Mode - (12/13/2020, 1 day)
 * Users can open articles in a minimalist reading mode
