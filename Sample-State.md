@@ -25,7 +25,7 @@
     },
     session: {
         user: {
-            id: 1
+            id: 1,
             username: "dartagnan",
             email: "dartagnan@gmail.com",
         }
