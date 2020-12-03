@@ -8,7 +8,8 @@
                 title: "The Lesson to Unlearn",
                 url: "http://paulgraham.com/lesson.html",
                 content: "The most damaging thing you learned in school...",
-                discover: true
+                featured: true,
+                save_id: 1
             },
             ...
         },
