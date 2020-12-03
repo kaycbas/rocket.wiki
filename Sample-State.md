@@ -10,7 +10,7 @@
                 imgUrl: "imgurl",
                 content: "The most damaging thing you learned in school...",
                 saveId: 1,
-                featured: true,
+                isFeatured: true,
                 isFavorited: false
             },
             ...
@@ -20,7 +20,7 @@
                 id: 1,
                 userId: 1,
                 articleId: 1,
-                archived: true,
+                isArchived: true,
             },
             ...
         }
