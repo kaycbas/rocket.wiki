@@ -9,8 +9,8 @@
                 url: "http://paulgraham.com/lesson.html",
                 imgUrl: "imgurl",
                 content: "The most damaging thing you learned in school...",
-                featured: true,
                 saveId: 1,
+                featured: true,
                 isFavorited: false
             },
             ...
