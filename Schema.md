@@ -19,7 +19,7 @@
 | title       | string    | not null, index       |
 | url         | string    | not null              |
 | content     | text      | not null              |
-| discover    | boolean   | not null              |
+| featured    | boolean   | not null              |
 * Index on title
 ## `Saves`
 |`Column Name`|`Data Type`|`Details`              |
