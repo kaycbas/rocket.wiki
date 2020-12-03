@@ -2,10 +2,6 @@
 ```js
 {
     entities: {
-        user: {
-            username: "dartagnan",
-            email: "dartagnan@gmail.com",
-        },
         articles: {
             1: {
                 id: 1,
@@ -28,7 +24,11 @@
         }
     },
     session: {
-        currentUserId: 1
+        user: {
+            id: 1
+            username: "dartagnan",
+            email: "dartagnan@gmail.com",
+        }
     },
     ui: {
         modal: true / false,
