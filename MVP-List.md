@@ -6,13 +6,13 @@ Capture content that fascinates you from across the web, then read, watch, or li
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in
-## 3. Manage Articles - (12/09/2020, 2 days)
-* Users have dashboards for their Saved, Archived, and Favorited articles
-* Users can Delete, Archive, and Favorite their Saved articles, moving them between dashboards
-## 4. Discover Articles - (12/11/2020, 2 days)
+## 3. Discover Articles - (12/11/2020, 2 days)
 * Users can navigate to a Discover tab for browsing new articles
 * Users can save articles from Discover
 * Saved articles will show up in the user's Saved dashboard
+## 4. Manage Articles - (12/09/2020, 2 days)
+* Users have dashboards for their Saved, Archived, and Favorited articles
+* Users can Delete, Archive, and Favorite their Saved articles, moving them between dashboards
 ## 5. Reading Mode - (12/13/2020, 1 day)
 * Users can open articles in a minimalist reading mode
 * Users can choose to view the original article
