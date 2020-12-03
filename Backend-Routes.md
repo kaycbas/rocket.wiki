@@ -19,4 +19,4 @@
 * `DELETE` `/api/articles/:article_id/saves` - un-saves and article
 ### `favorites`
 * `POST` `/api/articles/:article_id/favorites` - favorites an article
-* `DELETE` `/api/articles/:article_id/saves` - un-favorites and article
+* `DELETE` `/api/articles/:article_id/favorites` - un-favorites and article
