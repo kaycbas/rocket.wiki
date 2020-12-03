@@ -9,7 +9,7 @@
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 ### `articles`
-* `GET` `/api/articles` - get all articles (optionally filtered by params)
+* `GET` `/api/articles` - get all articles (filtered by `data`/`params`)
 * `GET` `/api/articles/:id` - get article details by id
 * `POST` `/api/articles` - create a new article
 * `DELETE` `/api/articles/:id` - delete an article
