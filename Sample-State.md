@@ -2,13 +2,9 @@
 ```js
 {
     entities: {
-        users: {
-            1: {
-                id: 1,
-                username: "dartagnan",
-                email: "dartagnan@gmail.com",
-            },
-            ...
+        user: {
+            username: "dartagnan",
+            email: "dartagnan@gmail.com",
         },
         articles: {
             1: {
