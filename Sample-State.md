@@ -7,7 +7,7 @@
                 id: 1,
                 title: "The Lesson to Unlearn",
                 url: "http://paulgraham.com/lesson.html",
-                imgUrl: "imgurl'
+                imgUrl: "imgurl',
                 content: "The most damaging thing you learned in school...",
                 featured: true,
                 saveId: 1,
