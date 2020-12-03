@@ -1,6 +1,6 @@
 # Database Schema
 ### `Users`
-|   Column Name   | Data Type |          Details          |
+|  `Column Name`  |`Data Type`|         `Details`         |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null, primary key     |
 | username        | string    | not null, indexed, unique |
@@ -13,7 +13,7 @@
 * Index on email, unique: true
 * Index on session_token, unique: true
 ### `Articles`
-| Column Name | Data Type | Details               |
+|`Column Name`|`Data Type`|`Details`              |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | title       | string    | not null, index       |
@@ -22,7 +22,7 @@
 | discover    | boolean   | not null              |
 * Index on title
 ## `Saves`
-| Column Name | Data Type | Details               |
+|`Column Name`|`Data Type`|`Details`              |
 |-------------|-----------|-----------------------|
 | id          | integer   | not null, primary key |
 | user_id     | integer   | not null, indexed     |
