@@ -13,15 +13,16 @@
 * Index on email, unique: true
 * Index on session_token, unique: true
 ### `Articles`
-|`Column Name`|`Data Type`|`Details`              |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| title       | string    | not null, indexed     |
-| content     | text      | not null              |
-| article_url | string    | not null              |
-| img_url     | string    | not null              |
-| featured    | boolean   | not null              |
+|`Column Name`|`Data Type`|`Details`                 |
+|-------------|-----------|--------------------------|
+| id          | integer   | not null, primary key    |
+| title       | string    | not null, indexed        |
+| content     | text      | not null                 |
+| article_url | string    | not null, indexed, unique|
+| img_url     | string    | not null                 |
+| featured    | boolean   | not null                 |
 * Index on title
+* Index on article_url, unique: true
 ## `Saves`
 |`Column Name`|`Data Type`|`Details`              |
 |-------------|-----------|-----------------------|
