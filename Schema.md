@@ -28,7 +28,15 @@
 | user_id     | integer   | not null, indexed     |
 | article_id  | integer   | not null, indexed     |
 | archived    | boolean   | not null              |
-| favorited   | boolean   | not null              |
 * Joins table linking Users and Articles
-* Index on [:user_id, :asset_id], unique: true
+* Index on [user_id, article_id], unique: true
+* Index on article_id
+## `Favorites`
+|`Column Name`|`Data Type`|`Details`              |
+|-------------|-----------|-----------------------|
+| id          | integer   | not null, primary key |
+| user_id     | integer   | not null, indexed     |
+| article_id  | integer   | not null, indexed     |
+* Joins table linking Users and Articles
+* Index on [user_id, article_id], unique: true
 * Index on article_id
