@@ -18,6 +18,7 @@
 | id          | integer   | not null, primary key |
 | title       | string    | not null, indexed     |
 | article_url | string    | not null              |
+| img_url     | string    | not null              |
 | content     | text      | not null              |
 | featured    | boolean   | not null              |
 * Index on title
