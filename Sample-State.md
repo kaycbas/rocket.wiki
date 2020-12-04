@@ -10,8 +10,8 @@
                 imgUrl: "imgurl",
                 content: "The most damaging thing you learned in school...",
                 saveId: 1,
-                isFeatured: true,
-                isFavorited: false
+                favoriteId: null,
+                isFeatured: true
             },
             ...
         },
