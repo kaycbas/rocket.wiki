@@ -48,6 +48,8 @@
 | `id`          | integer   | not null, primary key |
 | `label`     | string   | not null, indexed     |
 | `author_id`  | integer   | not null, indexed     |
+* Index on label
+* Index on author_id
 ### `taggings`
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
