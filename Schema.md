@@ -22,7 +22,7 @@
 | `featured`    | boolean   | not null                 |
 * Index on `title`
 * Index on `article_url, unique: true`
-## `saves`
+### `saves`
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
@@ -32,7 +32,7 @@
 * Joins table linking Users and Articles
 * Index on `[user_id, article_id], unique: true`
 * Index on `article_id`
-## `favorites`
+### `favorites`
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
