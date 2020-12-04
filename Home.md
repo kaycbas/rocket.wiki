@@ -1,4 +1,4 @@
-![Rocket](https://github.com/kaycbas/rocket/blob/main/app/assets/images/rocket_full_logo.png | width=400)
+![Rocket](https://github.com/kaycbas/rocket/blob/main/app/assets/images/rocket_full_logo.png)
 # Welcome to the Rocket wiki! :rocket:
 #### [Rocket Live]() (coming soon)
 
