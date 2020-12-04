@@ -19,7 +19,6 @@
 | `title`       | string    | not null, indexed        |
 | `content`     | text      | not null                 |
 | `article_url` | string    | not null, indexed, unique|
-| `img_url`     | string    | not null                 |
 | `featured`    | boolean   | not null                 |
 * Index on `title`
 * Index on `article_url, unique: true`
