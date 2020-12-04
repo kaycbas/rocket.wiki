@@ -41,3 +41,18 @@
 * Joins table linking Users and Articles
 * Index on `[user_id, article_id], unique: true`
 * Index on `article_id`
+## Bonus
+## `tags`
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `label`     | string   | not null, indexed     |
+| `author_id`  | integer   | not null, indexed     |
+## `taggings`
+| Column Name | Data Type | Details               |
+|-------------|-----------|-----------------------|
+| `id`          | integer   | not null, primary key |
+| `tag_id`     | integer   | not null, indexed     |
+| `article_id`  | integer   | not null, indexed     |
+* Index on `[tag_id, article_id], unique: true`
+* Index on `article_id`
