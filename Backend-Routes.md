@@ -15,8 +15,8 @@
 * `DELETE` `/api/articles/:id` - delete an article
 ### `saves`
 * `POST` `/api/articles/:article_id/saves` - saves an article
-* `PATCH` `/api/saves/:save_id` - edits the save relationship between user and article
+* `PATCH` `/api/saves/:id` - edits the save relationship between user and article
 * `DELETE` `/api/articles/:article_id/saves` - un-saves an article
 ### `favorites`
 * `POST` `/api/articles/:article_id/favorites` - favorites an article
-* `DELETE` `/api/articles/:article_id/favorites` - un-favorites an article
+* `DELETE` `/api/favorites/:id` - un-favorites an article
