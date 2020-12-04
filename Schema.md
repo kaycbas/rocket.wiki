@@ -56,5 +56,6 @@
 | `id`          | integer   | not null, primary key |
 | `tag_id`     | integer   | not null, indexed     |
 | `article_id`  | integer   | not null, indexed     |
+* Joins table between tags and articles
 * Index on `[tag_id, article_id], unique: true`
 * Index on `article_id`
