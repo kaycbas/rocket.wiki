@@ -42,13 +42,13 @@
 * Index on `[user_id, article_id], unique: true`
 * Index on `article_id`
 ## Bonus
-## `tags`
+### `tags`
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
 | `label`     | string   | not null, indexed     |
 | `author_id`  | integer   | not null, indexed     |
-## `taggings`
+### `taggings`
 | Column Name | Data Type | Details               |
 |-------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary key |
