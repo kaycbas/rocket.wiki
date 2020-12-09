@@ -1,5 +1,5 @@
 # Welcome to the Rocket wiki! :rocket:
-#### [Rocket Live]() (coming soon)
+#### [Rocket Live](https://rocket-kb.herokuapp.com/#/)
 
 ## Rocket Design Documents
 * [[MVP List|MVP List]]
