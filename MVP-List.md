@@ -22,6 +22,6 @@ Capture content that fascinates you from across the web, then read, watch, or li
 ## 7. Production README - (12/14/2020, 0.5 days)
 ## Bonus: 
 * Users can tag articles
-* Users can highlight articles
 * Reading Mode for articles saved via URL (involves web scraping)
 * Chrome extension for saving articles
+* Users can highlight articles
